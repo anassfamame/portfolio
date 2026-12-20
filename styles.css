@@ -792,3 +792,35 @@ html[data-theme="light"] .contact-card .button-ghost{color:#23384e}
 @media(max-width:760px){.nav-shell{flex-wrap:nowrap}.primary-nav{order:initial;flex-basis:auto}.theme-toggle{min-width:44px;width:44px;padding:0}.theme-label{display:none}.hero{padding-top:38px}.hero-copy h1{font-size:clamp(2.35rem,10vw,3.8rem)}.achievement-grid{grid-template-columns:1fr}.section{padding:75px 0}}
 @media(max-width:390px){.brand-text small{display:none}.brand-mark{width:42px;height:42px}.theme-toggle{width:38px;min-width:38px}.nav-shell{gap:7px}}
 @media(prefers-reduced-motion:reduce){.command-card:hover{transform:none}}
+
+/* Mode clair : lisibilité des panneaux restés sombres (déc. 2026) */
+html[data-theme="light"] .impact-panel{background:#f7f4ee;border-color:#e4ddd0}
+html[data-theme="light"] .impact-panel .impact-title{color:#995b2c}
+html[data-theme="light"] .impact-panel ul{color:#33465a}
+html[data-theme="light"] .impact-panel li::before{color:#995b2c}
+html[data-theme="light"] .mini-impact{background:#f7f4ee;border-color:#e4ddd0}
+html[data-theme="light"] .mini-impact strong{color:#995b2c}
+html[data-theme="light"] .mini-impact span{color:#33465a}
+html[data-theme="light"] .project-flow span{background:#fff;border-color:#d9e0e6;color:#33465a}
+html[data-theme="light"] .project-flow i{color:#995b2c}
+html[data-theme="light"] .project-meta em{background:#eef6f2;border-color:#bcdccd;color:#1f6b4e}
+html[data-theme="light"] .project-stack span,
+html[data-theme="light"] .tags span,
+html[data-theme="light"] .command-card .tool-list span,
+html[data-theme="light"] .command-tags span{background:#f4f6f8;border-color:#d6dde4;color:#33465a}
+html[data-theme="light"] .architecture-map{background:linear-gradient(155deg,#f4f6f8,#e9edf1);border-color:#d9e0e6}
+html[data-theme="light"] .command-grid div{background:#fff;border-color:#e0e5ea}
+html[data-theme="light"] .command-grid span{color:#6a7889}
+html[data-theme="light"] .cert-overview{background:#fff;border-color:#d9e0e6;box-shadow:0 18px 40px rgba(29,47,68,.08)}
+html[data-theme="light"] .cert-overview strong{color:#1b293b}
+html[data-theme="light"] .cert-overview>div:first-child span,html[data-theme="light"] .cert-overview p{color:#536375}
+html[data-theme="light"] .cert-overview-tags span{background:#f4f6f8;border-color:#d6dde4;color:#33465a}
+html[data-theme="light"] .cert-item,html[data-theme="light"] .cert-item-featured{background:#f8f9fb;border-color:#e0e5ea}
+html[data-theme="light"] .cert-item strong{color:#1b293b}
+html[data-theme="light"] .cert-item small{color:#5b6b7c}
+html[data-theme="light"] .cert-code{background:#fff5e8;border-color:#e3c8a8;color:#995b2c}
+html[data-theme="light"] .cert-status{background:#eef2f8;border-color:#cdd8e6;color:#3d5a80}
+html[data-theme="light"] .cert-domain-head p{color:#3d5a80}
+html[data-theme="light"] .cert-domain-index{background:#fff5e8;border-color:#e3c8a8;color:#995b2c}
+html[data-theme="light"] .cert-domain-note{color:#33465a}
+html[data-theme="light"] .tech-ribbon span{background:#f4f6f8;border-color:#d6dde4;color:#33465a}

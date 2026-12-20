@@ -1,6 +1,6 @@
 # Anass Famame — Senior IT Manager Leader / RSI
 
-Portfolio exécutif et technique bilingue de **Anass Famame**, Senior IT Manager Leader, Responsable des Systèmes d’Information et IT Transformation Leader basé à Casablanca. La page utilise automatiquement sa photo de profil GitHub officielle.
+Portfolio exécutif et technique bilingue de **Anass Famame**, Senior IT Manager Leader, Responsable des Systèmes d’Information et IT Transformation Leader, ouvert aux opportunités au Maroc et à l’international. La page utilise automatiquement sa photo de profil GitHub officielle.
 
 ## Positionnement
 

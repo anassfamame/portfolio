@@ -8,7 +8,7 @@ Le portfolio présente un profil de leadership IT complet :
 
 - vision exécutive, gouvernance, feuille de route, risques, investissements, prestataires et management ;
 - executive leadership with a CEO mindset focused on value, risk, ROI and growth ;
-- pilotage de plus de 7 sites et 70 utilisateurs, architecture réseau multisite et segmentation VLAN ;
+- pilotage de plus de 7 sites, architecture réseau multisite et segmentation VLAN ;
 - modèle d’architecture sécurisé et anonymisé pour les environnements multisites ;
 - cybersécurité, Fortinet, identité et Microsoft 365 ;
 - Linux Server, Windows Server et services d’infrastructure ;

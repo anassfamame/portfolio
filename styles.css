@@ -824,3 +824,6 @@ html[data-theme="light"] .cert-domain-head p{color:#3d5a80}
 html[data-theme="light"] .cert-domain-index{background:#fff5e8;border-color:#e3c8a8;color:#995b2c}
 html[data-theme="light"] .cert-domain-note{color:#33465a}
 html[data-theme="light"] .tech-ribbon span{background:#f4f6f8;border-color:#d6dde4;color:#33465a}
+.cloud-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.cloud-tags span{padding:6px 9px;border:1px solid rgba(131,245,204,.2);background:rgba(131,245,204,.05);border-radius:999px;color:#d8eee6;font-size:.68rem;font-weight:700}
+html[data-theme="light"] .cloud-tags span{background:#f4f6f8;border-color:#d6dde4;color:#33465a}
